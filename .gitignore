@@ -1,0 +1,29 @@
+# Environment & secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime database & logs
+data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
